@@ -1,4 +1,4 @@
-# WordPress
+# WordPress 7.2
 
 A ready-to-run WordPress environment for the WEBT class. Two containers:
 WordPress (Apache + PHP) and a MariaDB database. Nothing to install beyond
